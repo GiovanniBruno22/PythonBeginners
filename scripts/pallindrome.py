@@ -1,5 +1,6 @@
 def is_symmetrical(input_str):
     input_str = input_str.lower()  # Convert to lowercase for case-insensitive comparison
+    """""
     length = len(input_str)
     midpoint = length // 2
 
@@ -7,6 +8,8 @@ def is_symmetrical(input_str):
         if input_str[i] != input_str[length - i - 1]:
             return False
     return True
+    """
+    return input_str==input_str[::-1]
 
 def main():
     user_input = input("Enter a string: ")
